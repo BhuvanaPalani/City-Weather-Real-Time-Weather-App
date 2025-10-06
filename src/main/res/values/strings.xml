@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name" translatable="false">Module 202 - Project 3</string>
+    <string name="title_select_a_city">Select a city</string>
+    <string name="cd_city_image">City illustration</string>
+    <string name="sunny">Sunny</string>
+    <string name="cloudiness">Cloudiness</string>
+    <string name="humidity">Humidity</string>
+    <string name="uv_index">UV Index</string>
+    <string name="error_generic">Unable to retrieve weather right now. Please try again.</string>
+    <string name="cloudy">Cloudy</string>
+</resources>
